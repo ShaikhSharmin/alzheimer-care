@@ -1,3 +1,4 @@
+import 'leaflet/dist/leaflet.css'; // For location 
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
